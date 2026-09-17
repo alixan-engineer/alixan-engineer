@@ -11,7 +11,7 @@ I build products from idea to production — architecture, backend, frontend, mo
 <p align="center">
   <a href="https://alixan.kz">Portfolio</a> •
   <a href="https://www.linkedin.com/in/alixan-engineer">LinkedIn</a> •
-  <a href="mailto:alixan.engineer@gmail.com">Email</a>
+  <a href="mailto:hi@alixan.kz">Email</a>
 </p>
 
 ---
@@ -103,7 +103,7 @@ My goal isn't just to write code — it's to ship something that actually works 
 </p>
 
 <p align="center">
-  <a href="mailto:alixan.engineer@gmail.com">Let's talk</a>
+  <a href="mailto:hi@alixan.kz">Let's talk</a>
   ·
   <a href="https://alixan.kz">alixan.kz</a>
 </p>
