@@ -10,7 +10,7 @@ I build products from idea to production — architecture, backend, frontend, mo
 
 <p align="center">
   <a href="https://alixan.kz">Portfolio</a> •
-  <a href="https://www.linkedin.com/in/alixan-engineer">LinkedIn</a> •
+  <a href="https://www.linkedin.com/in/alikhan-zhumazhanov">LinkedIn</a> •
   <a href="mailto:hi@alixan.kz">Email</a>
 </p>
 
