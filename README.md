@@ -1,109 +1,47 @@
-<h1 align="center">Hi 👋, I'm Alikhan</h1>
+# Hi, I'm Alikhan
 
-<h3 align="center">
-Software Engineer · Tech Lead · Product Builder
-</h3>
+### Fullstack Software Engineer
 
-<p align="center">
-I build products from idea to production — architecture, backend, frontend, mobile and infrastructure.
-</p>
+10 years in IT · 7 years of commercial development experience.
 
-<p align="center">
-  <a href="https://alixan.kz">Portfolio</a> •
-  <a href="https://www.linkedin.com/in/alikhan-zhumazhanov">LinkedIn</a> •
-  <a href="mailto:hi@alixan.kz">Email</a>
-</p>
+Experienced in startups, enterprise companies and banking.
+I design, develop and launch software products from scratch.
+
+Based in Almaty, Kazakhstan.
+
+[Portfolio](https://alixan.kz) · [Resume](https://alixan.kz/CV.pdf) · [LinkedIn](https://www.linkedin.com/in/alikhan-zhumazhanov) · [Email](mailto:hi@alixan.kz)
 
 ---
 
-### 👨‍💻 About me
+## Tech Stack
 
-* 🇰🇿 Software engineer from Almaty, Kazakhstan
-* 💻 7+ years of commercial development experience
-* 🚀 Building products from scratch and shipping them to production
-* 🧠 Experienced in frontend, backend, mobile and system architecture
-* 👥 Former Head of Frontend with engineering leadership experience
-* 🏗️ Interested in scalable systems, developer experience and product engineering
-* ⚡ Currently focused on **Go, TypeScript and Dart**
+- **Frontend:** Angular, React, Vue, Nuxt, TypeScript
+- **Backend:** Java, Spring Boot, Go, Node.js, NestJS
+- **Databases:** PostgreSQL, MongoDB
+- **Mobile:** Flutter, Dart
 
 ---
 
-### 🚀 What I'm building
+## Personal Projects
 
-#### Alixan UI
-
-A lightweight Cupertino-inspired design system for modern web and mobile interfaces.
-
-→ [ui.alixan.kz](https://ui.alixan.kz)
-
-#### Kaspi Bot
-
-A SaaS platform that automates sales workflows for Kaspi merchants.
-
-Built and operated end-to-end — architecture, backend and production infrastructure.
-
-**Go · MongoDB · Redis · Docker · Nginx**
+- **[Alixan UI](https://ui.alixan.kz)** — Cupertino-inspired design system.
+- **[Kaspi Bot](https://bot.alixan.kz)** — SaaS platform for Kaspi merchants.
+- **Takta.kz** — Classifieds marketplace with 12,000+ installs and 5,000+ listings.
+- **FreelancePlus** — Freelance marketplace with integrated online payments.
 
 ---
 
-### 🧩 Things I've built
+## Professional Experience
 
-Over the years I've worked on fintech, e-commerce, marketplaces, SaaS products and large internal systems.
-
-Some highlights:
-
-* 🏦 Banking products for installment payments and lending
-* 🧾 Utility billing platform used by settlement centers
-* 🛒 Large-scale e-commerce systems
-* 📱 Marketplace built from scratch with **12,000+ installs**
-* 💬 Real-time chat and anti-fraud systems
-* 💳 Freelance marketplace with integrated online payments
-* 🏛️ Enterprise systems for government organizations
+- **KKS Digital** — Utility billing system.
+- **Halyk Bank** — Installment and lending products.
+- **Ryware** — Web applications for US clients.
+- **Gulser Computers** — E-commerce and ERP systems.
+- **IDET** — Government web portal.
 
 ---
 
-### 🛠 Tech stack
+## Contact
 
-**Languages**
-
-`Go` · `TypeScript` · `Dart`
-
-**Frontend**
-
-`React` · `Vue` · `Angular` · `Nuxt` · `Next.js` · `RxJS` · `Redux` · `Tailwind CSS`
-
-**Backend**
-
-`Go` · `Node.js` · `NestJS`
-
-**Mobile**
-
-`Flutter` · `Firebase`
-
-**Databases & Infrastructure**
-
-`PostgreSQL` · `MongoDB` · `Redis` · `Docker` · `Docker Compose` · `Nginx` · `Linux`
-
----
-
-### 💡 How I work
-
-I like projects where there's an idea or a complicated system that needs to be turned into a working product.
-
-I can take ownership of the whole engineering process:
-
-**idea → architecture → implementation → infrastructure → production**
-
-My goal isn't just to write code — it's to ship something that actually works and creates value.
-
----
-
-<p align="center">
-  <b>Have an interesting project?</b>
-</p>
-
-<p align="center">
-  <a href="mailto:hi@alixan.kz">Let's talk</a>
-  ·
-  <a href="https://alixan.kz">alixan.kz</a>
-</p>
+- Website: [alixan.kz](https://alixan.kz)
+- Email: [hi@alixan.kz](mailto:hi@alixan.kz)
